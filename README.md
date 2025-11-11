@@ -1,1 +1,1 @@
-# dual-invariant_defense_for_ReID
+# Debiased Dual-Invariant Defense for Adversarially Robust Person Re-Identification
